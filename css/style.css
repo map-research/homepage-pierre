@@ -37,6 +37,21 @@ body {
   background: var(--color-bg);
 }
 
+.married {
+  margin: 10px 0 0;
+  font-size: 15px;
+  font-style: italic;
+  color: var(--color-text-subtle);
+}
+.married a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--color-border-strong);
+}
+.married a:hover { text-decoration-color: currentColor; }
+
 main { flex: 1 0 auto; }
 
 /* Home page: centre the profile vertically */
